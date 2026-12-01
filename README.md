@@ -1,7 +1,6 @@
 - Learning python  fundamentals by coding regularly and commiting code files on github 
 - this is my first project in python programming
 - snake water gun game - project 1 in python programming
-- I added a program for calculator using loops functions and some other concepts for practice of loops functions and basics i will make it more enhanced in future 
- Added program of quiz game now which has 5 questions to answer it had some very basic questions which user had to answer and get score and correct answer percentage
-added mini atm too and i will add an enhanced atm program too and some others too as i built them in future 
+- I added a program for mini atm
 - i added now a perfect guess program 
+- i added  a program for basic calculator
